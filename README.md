@@ -1,8 +1,8 @@
 # Batik Grand Prix: Archipelago Cup — 4 Tracks • 12 Karts • 8 Items • Cup + Time Trial
 
 [![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
-[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/casg7322-ui/batik-grand-prix-archipelago-cup/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
-[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/casg7322-ui/batik-grand-prix-archipelago-cup/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/casg7322-ui/batik-grand-prix-kart-cup/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/casg7322-ui/batik-grand-prix-kart-cup/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 
 A complete kart-racing championship in the browser: batik-dotted menus, four
 Indonesian-archipelago circuits, twelve named racers, eight original items, and
